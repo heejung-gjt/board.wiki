@@ -1,7 +1,6 @@
 ## CRUD API
 
 <br>
-<br>
 <details>
 <summary>
 :bookmark_tabs:  Unit Test
