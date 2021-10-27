@@ -8,6 +8,7 @@
 <ul>
 
 <li> <a href='https://github.com/heejung-gjt/board/wiki/Unit-Test'>user app</a></li>
+<li> <a href='https://github.com/heejung-gjt/board/wiki/Unit-Test'>post app</a></li>
 </ul>
 </ul>
 </details>
