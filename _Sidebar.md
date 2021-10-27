@@ -7,7 +7,7 @@
 </summary>
 <ul>
 
-<li> <a href='https://github.com/heejung-gjt/board/wiki/Unit-Test'>진행상황</a></li>
+<li> <a href='https://github.com/heejung-gjt/board/wiki/Unit-Test'>회원가입</a></li>
 </ul>
 </ul>
 </details>
